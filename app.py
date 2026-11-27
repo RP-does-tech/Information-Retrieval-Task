@@ -162,7 +162,8 @@ with st.sidebar:
     with st.container(horizontal_alignment="center", key="sidebar_logo"):
         st.image(
             str(BASE_DIR / "assets" / "university_logo.png"),
-            width=120
+            width=250,
+            alt="University Sultan Sharif Ali logo"
         )
 
     st.markdown("### University Sultan Sharif Ali")
@@ -349,7 +350,6 @@ RELATED_TOPICS = {
 }
 
 
-
 # ==========================================
 # 7. DASHBOARD
 # ==========================================
@@ -364,6 +364,14 @@ if page == "Dashboard":
         '</div>',
         unsafe_allow_html=True
     )
+
+    _, banner_column, _ = st.columns([3, 4, 3])
+    with banner_column:
+        st.image(
+            str(BASE_DIR / "assets" / "dashboard_banner.png"),
+            width="stretch",
+            alt="University Sultan Sharif Ali learning resources banner"
+        )
 
     st.markdown(
         '<p class="main-title">Dashboard</p>',
@@ -400,46 +408,42 @@ if page == "Dashboard":
         "educational materials and explore different topics."
     )
 
-    st.subheader("Available Learning Categories")
-
-    topics = sorted(df["topic"].dropna().unique())
-
-    columns = st.columns(3)
-
-    for index, topic in enumerate(topics):
-
-        with columns[index % 3]:
-
-            st.button(
-                topic,
-                key=f"category_button_{index}",
-                width="stretch",
-                on_click=go_to_category,
-                args=(topic,)
-            )
-
 # ==========================================
 # 8. FIND RESOURCES
 # ==========================================
 
 elif page == "Find Resources":
 
-    st.markdown(
-        '<p class="main-title">Find Learning Resources</p>',
-        unsafe_allow_html=True
-    )
+    # Banner at 40% of the page width, centered above the search area
+    _, banner_column, _ = st.columns([3, 4, 3])
+    with banner_column:
+        st.image(
+            str(BASE_DIR / "assets" / "learning_resources_logo.png"),
+            width="stretch",
+            alt="UNISSA Student Learning Resources logo"
+        )
 
-    st.write(
-        "Search for tutorials, workshops, seminars "
-        "and educational materials."
-    )
+    # Center the search area on the page, like a Google-style search bar
+    _, search_column, _ = st.columns([1, 3, 1])
 
-    query = st.text_input(
-        "What would you like to learn?",
-        placeholder="Example: Python programming"
-    )
+    with search_column:
 
-    if st.button(":material/search: Search", type="primary"):
+        with st.form("resource_search", border=False):
+            query = st.text_input(
+                "Search learning resources",
+                type="search",
+                placeholder="Example: Python programming",
+                label_visibility="collapsed"
+            )
+
+            search_clicked = st.form_submit_button(
+                "Search",
+                icon=":material/search:",
+                type="primary",
+                width="stretch"
+            )
+
+    if search_clicked:
 
         if query.strip():
 
@@ -512,7 +516,23 @@ elif page == "Browse Categories":
         "Explore educational resources by learning topic."
     )
 
+    st.subheader("Available Learning Categories")
+
     topics = sorted(df["topic"].dropna().unique())
+
+    columns = st.columns(3)
+
+    for index, topic in enumerate(topics):
+
+        with columns[index % 3]:
+
+            st.button(
+                topic,
+                key=f"category_button_{index}",
+                width="stretch",
+                on_click=go_to_category,
+                args=(topic,)
+            )
 
     selected_topic = st.selectbox(
         "Select a learning category",
