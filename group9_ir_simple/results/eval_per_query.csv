@@ -1,0 +1,25 @@
+id,type,query,system,P@5,Recall@10,AP,top 3 results
+Q01,keyword,phishing emails,BM25,0.2,1.0,1.0,R002
+Q01,keyword,phishing emails,BM25 + expansion,0.2,1.0,1.0,R002
+Q02,keyword,python data analysis,BM25,0.4,1.0,0.75,"R005, R003, R010"
+Q02,keyword,python data analysis,BM25 + expansion,0.4,1.0,0.75,"R005, R003, R010"
+Q03,keyword,ethics,BM25,0.6,0.75,0.75,"R001, R012, R025"
+Q03,keyword,ethics,BM25 + expansion,0.6,0.75,0.75,"R001, R012, R025"
+Q04,keyword,configure router network,BM25,0.2,1.0,1.0,"R024, R003"
+Q04,keyword,configure router network,BM25 + expansion,0.2,1.0,1.0,"R024, R003"
+Q05,keyword,web design,BM25,0.4,1.0,1.0,"R016, R018, R014"
+Q05,keyword,web design,BM25 + expansion,0.4,1.0,1.0,"R016, R018, R014"
+Q06,keyword,data visualisation dashboards,BM25,0.2,1.0,1.0,"R006, R005, R025"
+Q06,keyword,data visualisation dashboards,BM25 + expansion,0.2,1.0,1.0,"R006, R005, R025"
+Q07,keyword,Islamic finance technology zakat,BM25,0.4,1.0,1.0,"R020, R019, R013"
+Q07,keyword,Islamic finance technology zakat,BM25 + expansion,0.4,1.0,1.0,"R020, R019, R013"
+Q08,keyword,teamwork software project,BM25,0.4,1.0,1.0,"R023, R022"
+Q08,keyword,teamwork software project,BM25 + expansion,0.4,1.0,1.0,"R023, R022"
+Q09,keyword,image recognition computer vision,BM25,0.2,1.0,1.0,R011
+Q09,keyword,image recognition computer vision,BM25 + expansion,0.2,1.0,1.0,R011
+Q10,vocabulary mismatch,protect myself from cyber fraud,BM25,0.0,0.0,0.0,
+Q10,vocabulary mismatch,protect myself from cyber fraud,BM25 + expansion,0.2,1.0,1.0,"R002, R001, R003"
+Q11,Malay,keselamatan siber,BM25,0.0,0.0,0.0,
+Q11,Malay,keselamatan siber,BM25 + expansion,0.8,1.0,1.0,"R002, R001, R003"
+Q12,misspelling,wireshak,BM25,0.0,0.0,0.0,
+Q12,misspelling,wireshak,BM25 + expansion,0.0,0.0,0.0,

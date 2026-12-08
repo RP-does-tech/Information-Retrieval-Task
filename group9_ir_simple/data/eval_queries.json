@@ -1,0 +1,120 @@
+[
+ {
+  "id": "Q01",
+  "type": "keyword",
+  "query": "phishing emails",
+  "need": "Learn how phishing emails work.",
+  "relevant": [
+   "R002"
+  ]
+ },
+ {
+  "id": "Q02",
+  "type": "keyword",
+  "query": "python data analysis",
+  "need": "Resources for analysing data with Python.",
+  "relevant": [
+   "R005",
+   "R007"
+  ]
+ },
+ {
+  "id": "Q03",
+  "type": "keyword",
+  "query": "ethics",
+  "need": "Anything about ethics in IT, AI or research.",
+  "relevant": [
+   "R001",
+   "R009",
+   "R012",
+   "R025"
+  ]
+ },
+ {
+  "id": "Q04",
+  "type": "keyword",
+  "query": "configure router network",
+  "need": "Notes on setting up a small network with routers.",
+  "relevant": [
+   "R024"
+  ]
+ },
+ {
+  "id": "Q05",
+  "type": "keyword",
+  "query": "web design",
+  "need": "Resources about designing websites.",
+  "relevant": [
+   "R016",
+   "R018"
+  ]
+ },
+ {
+  "id": "Q06",
+  "type": "keyword",
+  "query": "data visualisation dashboards",
+  "need": "How to present data with charts and dashboards.",
+  "relevant": [
+   "R006"
+  ]
+ },
+ {
+  "id": "Q07",
+  "type": "keyword",
+  "query": "Islamic finance technology zakat",
+  "need": "Technology applied to Islamic finance and zakat.",
+  "relevant": [
+   "R019",
+   "R020"
+  ]
+ },
+ {
+  "id": "Q08",
+  "type": "keyword",
+  "query": "teamwork software project",
+  "need": "How to organise a group software project.",
+  "relevant": [
+   "R022",
+   "R023"
+  ]
+ },
+ {
+  "id": "Q09",
+  "type": "keyword",
+  "query": "image recognition computer vision",
+  "need": "Learning how computers recognise images.",
+  "relevant": [
+   "R011"
+  ]
+ },
+ {
+  "id": "Q10",
+  "type": "vocabulary mismatch",
+  "query": "protect myself from cyber fraud",
+  "need": "How can I avoid being cheated online?",
+  "relevant": [
+   "R002"
+  ]
+ },
+ {
+  "id": "Q11",
+  "type": "Malay",
+  "query": "keselamatan siber",
+  "need": "Cybersecurity resources (query typed in Malay).",
+  "relevant": [
+   "R001",
+   "R002",
+   "R003",
+   "R004"
+  ]
+ },
+ {
+  "id": "Q12",
+  "type": "misspelling",
+  "query": "wireshak",
+  "need": "Notes on Wireshark (user mistypes the name).",
+  "relevant": [
+   "R003"
+  ]
+ }
+]
